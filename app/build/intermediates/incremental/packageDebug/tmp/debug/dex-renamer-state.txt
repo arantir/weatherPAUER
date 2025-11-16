@@ -1,0 +1,4 @@
+#Sun Nov 16 03:16:07 YEKT 2025
+base.0=G\:\\maul ad\\androidPrj\\weatherPAUER\\app\\build\\intermediates\\dex\\debug\\mergeDexDebug\\classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

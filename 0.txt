@@ -1,0 +1,5 @@
+gradle clean
+
+gradle :app:assembleDebug --refresh-dependencies
+
+gradle :app:assembleDebug
